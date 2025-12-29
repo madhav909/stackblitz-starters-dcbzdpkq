@@ -1,0 +1,9 @@
+{
+  "name": "frontend",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "svelte": "^4.2.18"
+  }
+}
